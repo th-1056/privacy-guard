@@ -1,0 +1,15 @@
+# 由 _shared\scripts\init-project.ps1 添加（2026-12-26）
+.claude/settings.local.json
+*.log
+dist/
+build/
+
+# Android / Gradle
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+app/build/
+xposed-api/build/
